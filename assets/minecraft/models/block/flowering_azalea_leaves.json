@@ -1,0 +1,8 @@
+{
+    "parent":"block/bushy_leaves",
+    "textures": {
+        "all":"block/flowering_azalea_leaves",
+	"bushy": "block/bushy_flowering_azalea_leaves",
+	"bushy": "block/bushy_flowering_azalea_leaves"
+    }
+}

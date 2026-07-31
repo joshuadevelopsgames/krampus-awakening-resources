@@ -1,0 +1,217 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [28, 20],
+	"models": [
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [-1, -10.5, 7]
+		},
+		{
+			"part": "mane",
+			"id": "mane",
+			"invertAxis": "xy",
+			"translate": [-1, -10, 3],
+			"rotate": [-90, 0, 0],
+			"animations": [
+				{
+					"this.rx": 0
+				}
+			]
+		},
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -10, -2],
+			"rotate": [-90, 0, 0],
+			"texture": "textures/entity/wolf/baby/paintedpup.png",
+			"textureSize": [28, 20],
+			"submodels": [
+				{
+					"id": "mybody",
+					"invertAxis": "xy",
+					"translate": [0, 11, 3],
+					"boxes": [
+						{"coordinates": [-2, -3, -2.75, 4, 6, 4], "textureOffset": [0, 10], "sizeAdd": 0.25}
+					],
+					"submodels": [
+						{
+							"id": "tail2",
+							"invertAxis": "xy",
+							"translate": [0, -3.25, 1],
+							"rotate": [90, 0, 0],
+							"boxes": [
+								{"coordinates": [-1, -4, -2, 2, 4, 2], "textureOffset": [20, 6]}
+							]
+						}
+					]
+				},
+				{
+					"id": "head2",
+					"invertAxis": "xy",
+					"translate": [0, 14.5, 4.5],
+					"rotate": [90, 0, 0],
+					"boxes": [
+						{"coordinates": [-1.5, -2, -5, 3, 2, 2], "textureOffset": [12, 10]},
+						{"coordinates": [-2.5, -2, -3, 5, 5, 5], "textureOffset": [0, 0]}
+					],
+					"submodels": [
+						{
+							"id": "ears",
+							"invertAxis": "xy",
+							"translate": [0, 2.5, 0],
+							"boxes": [
+								{"coordinates": [0.6, 0.5, -1, 2, 2, 1], "textureOffset": [15, 2]}
+							],
+							"submodels": [
+								{
+									"id": "body_sub_3",
+									"invertAxis": "xy",
+									"mirrorTexture": "u",
+									"translate": [0, -2.5, 0],
+									"boxes": [
+										{"coordinates": [-2.6, 3, -1, 2, 2, 1], "textureOffset": [15, 2]}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "mylegs",
+					"invertAxis": "xy",
+					"translate": [0, 11, 3],
+					"rotate": [90, 0, 0],
+					"submodels": [
+						{
+							"id": "leg5",
+							"invertAxis": "xy",
+							"translate": [1.5, -3, 2],
+							"boxes": [
+								{"coordinates": [-1, -3, -1, 2, 4, 2], "textureOffset": [16, 14]}
+							]
+						},
+						{
+							"id": "leg7",
+							"invertAxis": "xy",
+							"translate": [1.5, -3, -2],
+							"boxes": [
+								{"coordinates": [-1, -3, -1, 2, 4, 2], "textureOffset": [16, 14]}
+							]
+						},
+						{
+							"id": "leg8",
+							"invertAxis": "xy",
+							"mirrorTexture": "u",
+							"translate": [-1.5, -3, -2],
+							"boxes": [
+								{"coordinates": [-1, -3, -1, 2, 4, 2], "textureOffset": [16, 14]}
+							]
+						},
+						{
+							"id": "leg6",
+							"invertAxis": "xy",
+							"mirrorTexture": "u",
+							"translate": [-1.5, -3, 2],
+							"boxes": [
+								{"coordinates": [-1, -3, -1, 2, 4, 2], "textureOffset": [16, 14]}
+							]
+						}
+					]
+				}
+			],
+			"animations": [
+				{
+					"this.rx": 0,
+					"body.sx": 0.9,
+					"body.sy": 0.9,
+					"body.sz": 0.9
+				},
+				{
+					"head2.rx": "if(limb_speed>=0.77 || is_aggressive, torad(-sin(limb_swing/2)*limb_speed*10+head_pitch), torad(head_pitch))",
+					"head2.rz": "torad(sin(limb_swing/2+0.5)*limb_speed)*4+body.rz/3",
+					"body.ty": "if(is_sitting, 19.75, 19.75)",
+					"body.rx": "if(limb_speed>=0.77 || is_aggressive, torad(sin(limb_swing/2+1.5)*limb_speed*8), torad(sin(age/16)/2))",
+					"mybody.rz": "torad(cos(limb_swing/2+1.5)*limb_speed*6)",
+					"mybody.rx": "if(is_sitting||is_riding, torad(45), pi/2)",
+					"mybody.tz": "if(is_sitting||is_riding, 1, 1)",
+					"mybody.ty": "if(is_sitting||is_riding, -9, -11)",
+					"mylegs.rx": "if(is_sitting||is_riding, torad(-45)-body.rx, -body.rx)",
+					"mylegs.tz": "1",
+					"head2.ry": "torad(clamp(head_yaw, -75, 75))",
+					"head2.ty": "if(is_sitting||is_riding, -12, -12.5)",
+					"head2.tz": "if(is_sitting||is_riding, -1.5, -2.5)",
+					"mylegs.rz": "-body.rz",
+					"ears.rx": "torad(sin(limb_swing/2*1.5)*limb_speed*10)"
+				},
+				{
+					"leg5.rx": "if(is_sitting||is_riding, torad(-45), limb_speed>=0.77 || is_aggressive, sin(limb_swing/2+2)*limb_speed, sin(limb_swing/2+1.5)*limb_speed/1.5)",
+					"leg5.ty": "if(is_sitting||is_riding, 3, limb_speed>=0.77 || is_aggressive, clamp(cos(limb_swing/2+2)*limb_speed*1+3, -3, 3), clamp(cos(limb_swing/2+2)*limb_speed*1+3, -2, 3))",
+					"leg5.tz": "if(is_sitting||is_riding, 4, limb_speed>=0.77 || is_aggressive, cos(limb_swing/2)*limb_speed/2+2, cos(limb_swing/2+1)*limb_speed/2+2)",
+					"leg6.rx": "if(is_sitting||is_riding, torad(-45), limb_speed>=0.77 || is_aggressive, -sin(limb_swing/2+4)*limb_speed, -sin(limb_swing/2+1.5)*limb_speed/1.5)",
+					"leg6.ty": "if(is_sitting||is_riding, 3, limb_speed>=0.77 || is_aggressive, clamp(-cos(limb_swing/2+4)*limb_speed*1+3, -3, 3), clamp(-cos(limb_swing/2+2)*limb_speed*1+3, -2, 3))",
+					"leg6.tz": "if(is_sitting||is_riding, 4, limb_speed>=0.77 || is_aggressive, -cos(limb_swing/2+2)*limb_speed/2+2, -cos(limb_swing/2+1)*limb_speed/2+2)",
+					"leg7.rx": "if(is_sitting||is_riding, torad(30), limb_speed>=0.77 || is_aggressive, sin(limb_swing/2)*limb_speed, sin(limb_swing/2)*limb_speed/1.5)",
+					"leg7.ty": "if(is_sitting||is_riding, 4, limb_speed>=0.77 || is_aggressive, clamp(cos(limb_swing/2+0.5)*limb_speed*1+3, -3, 3), clamp(cos(limb_swing/2)*limb_speed*1+3, -2, 3))",
+					"leg7.tz": "if(is_sitting||is_riding, 0, limb_speed>=0.77 || is_aggressive, cos(limb_swing/2-0.5)*limb_speed/2-2, cos(limb_swing/2-0.5)*limb_speed/2-2)",
+					"leg8.rx": "if(is_sitting||is_riding, torad(30), limb_speed>=0.77 || is_aggressive, -sin(limb_swing/2+2)*limb_speed, -sin(limb_swing/2)*limb_speed/1.5)",
+					"leg8.ty": "if(is_sitting||is_riding, 4,limb_speed>=0.77 || is_aggressive, clamp(-cos(limb_swing/2+2.5)*limb_speed*1+3, -3, 3), clamp(-cos(limb_swing/2)*limb_speed*1+3, -2, 3))",
+					"leg8.tz": "if(is_sitting||is_riding, 0, limb_speed>=0.77 || is_aggressive, -cos(limb_swing/2+1.5)*limb_speed/2-2, -cos(limb_swing/2-0.5)*limb_speed/2-2)",
+					"tail2.rx": "if(is_sitting||is_riding, torad(35), limb_speed>=0.77 || is_aggressive, sin(limb_swing/2)*limb_speed/1.75, tail.rx-torad(80))",
+					"tail2.ry": "tail.rz",
+					"tail2.rz": "0.75*tail.ry"
+				},
+				{
+					"var.amount": "if(var.random == 0, lerp(random(), 0.1, 1.1), var.amount)",
+					"var.random": "if(var.random >= 20 || var.counter != 0, 0, var.random + var.amount * frame_time/4)",
+					"var.counter": "if(var.counter >= 1 || var.random != 0, 0, var.counter + 1 * frame_time/4)"
+				},
+				{
+					"head2.rz": "torad(var.counter * sin(age)*40)+(torad(sin(limb_swing/2+0.5)*limb_speed)*4+body.rz/3)"
+				},
+				{
+					"var.amount1": "if(var.random1 == 0, lerp(random(), 0.1, 1.1), var.amount1)",
+					"var.random1": "if(var.random1 >= 8 || var.counter1 != 0, 0, var.random1 + var.amount1 * frame_time/2)",
+					"var.counter1": "if(var.counter1 >= 1 || var.random1 != 0, 0, var.counter1 + 1 * frame_time/2)"
+				},
+				{
+					"tail2.ry": "torad(var.counter1 * sin(age)*40)"
+				}
+			]
+		},
+		{
+			"part": "leg1",
+			"id": "leg1",
+			"invertAxis": "xy",
+			"translate": [-2.5, -8, -7]
+		},
+		{
+			"part": "leg2",
+			"id": "leg2",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [0.5, -8, -7]
+		},
+		{
+			"part": "leg3",
+			"id": "leg3",
+			"invertAxis": "xy",
+			"translate": [-2.5, -8, 4]
+		},
+		{
+			"part": "leg4",
+			"id": "leg4",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [0.5, -8, 4]
+		},
+		{
+			"part": "tail",
+			"id": "tail",
+			"invertAxis": "xy",
+			"translate": [-1, -12, -10]
+		}
+	]
+}

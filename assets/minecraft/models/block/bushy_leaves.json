@@ -1,0 +1,43 @@
+{
+	"parent": "block/block",
+	"textures": {
+		"particle": "#all"
+	},
+	"elements": [
+		{
+			"name": "Element",
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#all", "cullface": "north"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#all", "cullface": "east"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#all", "cullface": "south"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#all", "cullface": "west"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#all", "cullface": "up"},
+				"down": {"uv": [16, 16, 0, 0], "texture": "#all", "cullface": "down"}
+			}
+		},
+		{
+			"name": "bushy",
+			"from": [-6.6876, -8, 13.6248],
+			"to": [25.3124, 24, 13.6258],
+			"shade": false,
+			"rotation": {"angle": 22.5, "axis": "y", "origin": [-6.5, -10, 13.5]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#bushy"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#bushy"}
+			}
+		},
+		{
+			"name": "bushy",
+			"from": [14.1249, -8, -9.3125],
+			"to": [14.1259, 24, 22.6875],
+			"shade": false,
+			"rotation": {"angle": 22.5, "axis": "y", "origin": [14, -10, 22.5]},
+			"faces": {
+				"east": {"uv": [0, 0, 16, 16], "texture": "#bushy"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#bushy"}
+			}
+		}
+	]
+}

@@ -1,0 +1,193 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 64],
+	"texture": "textures/entity/zombie/zombie_baby.png",
+	"models": [
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"boxes": [
+				{
+					"coordinates": [-4.5, 20, -1.5, 9, 9, 3],
+					"uvNorth": [0, 0, 6, 6],
+					"uvEast": [4, 7, 6, 13],
+					"uvSouth": [0, 7, 6, 13],
+					"uvWest": [4, 7, 2, 13],
+					"uvUp": [24, 9, 18, 7],
+					"uvDown": [24, 10, 18, 12]
+				}
+			],
+			"submodels": [
+				{
+					"id": "bone",
+					"invertAxis": "xy",
+					"mirrorTexture": "u",
+					"translate": [-0.5, 22.25, -2],
+					"rotate": [0, 0, -25],
+					"boxes": [
+						{
+							"coordinates": [-4, 1, -0.75, 3, 1.5, 1.5],
+							"uvNorth": [31, 12, 29, 13],
+							"uvEast": [33, 12, 32, 13],
+							"uvSouth": [31, 12, 29, 13],
+							"uvWest": [33, 12, 32, 13],
+							"uvUp": [29, 13, 31, 12],
+							"uvDown": [29, 12, 31, 13]
+						}
+					]
+				},
+				{
+					"id": "bone2",
+					"invertAxis": "xy",
+					"translate": [3.75, 24.75, 0],
+					"rotate": [0, 0, 25],
+					"boxes": [
+						{
+							"coordinates": [-3, 0, -2.75, 3, 1.5, 1.5],
+							"uvNorth": [29, 12, 31, 13],
+							"uvEast": [32, 12, 33, 13],
+							"uvSouth": [29, 12, 31, 13],
+							"uvWest": [32, 12, 33, 13],
+							"uvUp": [31, 13, 29, 12],
+							"uvDown": [31, 12, 29, 13]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "headwear",
+			"id": "headwear",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"boxes": [
+				{
+					"coordinates": [-5, 21, -1, 10, 8, 2],
+					"uvNorth": [39, 8, 49, 16],
+					"uvEast": [37, 8, 39, 16],
+					"uvSouth": [51, 8, 61, 16],
+					"uvWest": [49, 8, 51, 16],
+					"uvUp": [49, 8, 39, 6],
+					"uvDown": [59, 6, 49, 8],
+					"sizeAdd": 0.5
+				}
+			]
+		},
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"boxes": [
+				{
+					"coordinates": [-6, 8, -2, 12, 12, 4],
+					"uvNorth": [7, 0, 13, 6],
+					"uvEast": [0, 21, 2, 27],
+					"uvSouth": [7, 7, 13, 13],
+					"uvWest": [21, 0, 23, 6],
+					"uvUp": [28, 15, 22, 13],
+					"uvDown": [28, 16, 22, 18]
+				},
+				{
+					"coordinates": [-1, 16, -4, 2, 2, 2],
+					"uvNorth": [8, 32, 9, 33],
+					"uvEast": [8, 32, 9, 33],
+					"uvSouth": [8, 32, 9, 33],
+					"uvWest": [8, 32, 9, 33],
+					"uvUp": [8, 32, 9, 33],
+					"uvDown": [8, 32, 9, 33]
+				},
+				{
+					"coordinates": [-1, 12, -4, 2, 2, 2],
+					"uvNorth": [20, 31, 21, 32],
+					"uvEast": [20, 31, 21, 32],
+					"uvSouth": [20, 31, 21, 32],
+					"uvWest": [20, 31, 21, 32],
+					"uvUp": [20, 31, 21, 32],
+					"uvDown": [20, 31, 21, 32]
+				},
+				{
+					"coordinates": [-1, 8, -4, 2, 2, 2],
+					"uvNorth": [28, 31, 29, 32],
+					"uvEast": [28, 31, 29, 32],
+					"uvSouth": [28, 31, 29, 32],
+					"uvWest": [28, 31, 29, 32],
+					"uvUp": [28, 31, 29, 32],
+					"uvDown": [28, 31, 29, 32]
+				}
+			]
+		},
+		{
+			"part": "left_arm",
+			"id": "left_arm",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [5, -22, 0],
+			"boxes": [
+				{
+					"coordinates": [-12, 8, -2, 6, 12, 4],
+					"uvNorth": [7, 14, 4, 20],
+					"uvEast": [5, 21, 3, 27],
+					"uvSouth": [7, 14, 4, 20],
+					"uvWest": [18, 21, 16, 27],
+					"uvUp": [0, 30, 3, 28],
+					"uvDown": [28, 0, 31, 2]
+				}
+			]
+		},
+		{
+			"part": "right_arm",
+			"id": "right_arm",
+			"invertAxis": "xy",
+			"translate": [-5, -22, 0],
+			"boxes": [
+				{
+					"coordinates": [6, 8, -2, 6, 12, 4],
+					"uvNorth": [4, 14, 7, 20],
+					"uvEast": [16, 21, 18, 27],
+					"uvSouth": [4, 14, 7, 20],
+					"uvWest": [3, 21, 5, 27],
+					"uvUp": [3, 29, 0, 28],
+					"uvDown": [31, 0, 28, 2]
+				}
+			]
+		},
+		{
+			"part": "left_leg",
+			"id": "left_leg",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [1.9, -12, 0],
+			"boxes": [
+				{
+					"coordinates": [-6, 0, -2, 6, 8, 4],
+					"uvNorth": [25, 24, 22, 28],
+					"uvEast": [11, 27, 9, 31],
+					"uvSouth": [28, 5, 25, 9],
+					"uvWest": [8, 27, 6, 31],
+					"uvUp": [29, 8, 32, 6],
+					"uvDown": [29, 9, 32, 11]
+				}
+			]
+		},
+		{
+			"part": "right_leg",
+			"id": "right_leg",
+			"invertAxis": "xy",
+			"translate": [-1.9, -12, 0],
+			"boxes": [
+				{
+					"coordinates": [0, 0, -2, 6, 8, 4],
+					"uvNorth": [22, 24, 25, 28],
+					"uvEast": [6, 27, 8, 31],
+					"uvSouth": [25, 5, 28, 9],
+					"uvWest": [9, 27, 11, 31],
+					"uvUp": [32, 8, 29, 6],
+					"uvDown": [32, 9, 29, 11]
+				}
+			]
+		}
+	]
+}

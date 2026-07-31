@@ -1,0 +1,8 @@
+{
+    "parent":"block/bushy_leaves_tinted",
+    "textures": {
+        "all":"block/pale_oak_leaves",
+	"bushy": "block/bushy_pale_oak_leaves",
+	"bushy": "block/bushy_pale_oak_leaves"
+    }
+}

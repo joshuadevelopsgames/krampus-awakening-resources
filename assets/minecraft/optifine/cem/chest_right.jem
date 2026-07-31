@@ -1,0 +1,226 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 64],
+	"models": [
+		{
+			"part": "base",
+			"id": "base",
+			"invertAxis": "xy",
+			"translate": [-8, 0, -8],
+			"rotate": [-180, 0, 0],
+			"boxes": [
+				{"coordinates": [-8, -10, 9, 15, 10, 14], "textureOffset": [0, 19]}
+			],
+			"animations": [
+				{
+					"this.rx": 0
+				}
+			]
+		},
+		{
+			"part": "lid",
+			"id": "lid",
+			"invertAxis": "xy",
+			"translate": [-8, -9, -7],
+			"rotate": [-180, 0, 0],
+			"boxes": [
+				{"coordinates": [-8, 4, 7, 15, 5, 14], "textureOffset": [0, 0]}
+			],
+			"submodels": [
+				{
+					"id": "ribbon1",
+					"invertAxis": "xy",
+					"translate": [-7.5, 4, 15],
+					"rotate": [0, -90, 0],
+					"boxes": [
+						{
+							"coordinates": [0, -5, -2, 5, 0, 4],
+							"uvNorth": [42, 52, 47, 52],
+							"uvEast": [38, 52, 42, 52],
+							"uvSouth": [51, 52, 56, 52],
+							"uvWest": [47, 52, 51, 52],
+							"uvUp": [10, 64, 5, 60],
+							"uvDown": [10, 60, 5, 64]
+						},
+						{
+							"coordinates": [0, 0, -2, 5, 0, 4],
+							"uvNorth": [42, 48, 47, 48],
+							"uvEast": [38, 48, 42, 48],
+							"uvSouth": [51, 48, 56, 48],
+							"uvWest": [47, 48, 51, 48],
+							"uvUp": [5, 60, 0, 56],
+							"uvDown": [5, 56, 0, 60]
+						},
+						{
+							"coordinates": [5, -5, -2, 0, 5, 4],
+							"uvNorth": [46, 52, 46, 57],
+							"uvEast": [21, 59, 25, 64],
+							"uvSouth": [50, 52, 50, 57],
+							"uvWest": [21, 59, 25, 64],
+							"uvUp": [46, 52, 46, 48],
+							"uvDown": [46, 48, 46, 52]
+						},
+						{
+							"coordinates": [0, -5, -2, 0, 5, 4],
+							"uvNorth": [54, 52, 54, 57],
+							"uvEast": [21, 59, 25, 64],
+							"uvSouth": [58, 52, 58, 57],
+							"uvWest": [21, 59, 25, 64],
+							"uvUp": [54, 52, 54, 48],
+							"uvDown": [54, 48, 54, 52]
+						}
+					]
+				},
+				{
+					"id": "ribbon2",
+					"invertAxis": "xy",
+					"translate": [-7.5, 4, 8],
+					"rotate": [0, -90, 0],
+					"boxes": [
+						{
+							"coordinates": [0, -5, -2, 5, 0, 4],
+							"uvNorth": [42, 52, 47, 52],
+							"uvEast": [38, 52, 42, 52],
+							"uvSouth": [51, 52, 56, 52],
+							"uvWest": [47, 52, 51, 52],
+							"uvUp": [10, 64, 5, 60],
+							"uvDown": [10, 60, 5, 64]
+						},
+						{
+							"coordinates": [0, 0, -2, 5, 0, 4],
+							"uvNorth": [42, 48, 47, 48],
+							"uvEast": [38, 48, 42, 48],
+							"uvSouth": [51, 48, 56, 48],
+							"uvWest": [47, 48, 51, 48],
+							"uvUp": [5, 60, 0, 56],
+							"uvDown": [5, 56, 0, 60]
+						},
+						{
+							"coordinates": [5, -5, -2, 0, 5, 4],
+							"uvNorth": [46, 52, 46, 57],
+							"uvEast": [21, 59, 25, 64],
+							"uvSouth": [50, 52, 50, 57],
+							"uvWest": [21, 59, 25, 64],
+							"uvUp": [46, 52, 46, 48],
+							"uvDown": [46, 48, 46, 52]
+						},
+						{
+							"coordinates": [0, -5, -2, 0, 5, 4],
+							"uvNorth": [54, 52, 54, 57],
+							"uvEast": [21, 59, 25, 64],
+							"uvSouth": [58, 52, 58, 57],
+							"uvWest": [21, 59, 25, 64],
+							"uvUp": [54, 52, 54, 48],
+							"uvDown": [54, 48, 54, 52]
+						}
+					]
+				},
+				{
+					"id": "ribbon3",
+					"invertAxis": "xy",
+					"translate": [-1.5, 4, 14],
+					"rotate": [0, -180, 0],
+					"boxes": [
+						{
+							"coordinates": [0, -5, -2, 5, 0, 4],
+							"uvNorth": [42, 52, 47, 52],
+							"uvEast": [38, 52, 42, 52],
+							"uvSouth": [51, 52, 56, 52],
+							"uvWest": [47, 52, 51, 52],
+							"uvUp": [10, 64, 5, 60],
+							"uvDown": [10, 60, 5, 64]
+						},
+						{
+							"coordinates": [0, 0, -2, 5, 0, 4],
+							"uvNorth": [42, 48, 47, 48],
+							"uvEast": [38, 48, 42, 48],
+							"uvSouth": [51, 48, 56, 48],
+							"uvWest": [47, 48, 51, 48],
+							"uvUp": [5, 60, 0, 56],
+							"uvDown": [5, 56, 0, 60]
+						},
+						{
+							"coordinates": [5, -5, -2, 0, 5, 4],
+							"uvNorth": [46, 52, 46, 57],
+							"uvEast": [21, 59, 25, 64],
+							"uvSouth": [50, 52, 50, 57],
+							"uvWest": [21, 59, 25, 64],
+							"uvUp": [46, 52, 46, 48],
+							"uvDown": [46, 48, 46, 52]
+						},
+						{
+							"coordinates": [0, -5, -2, 0, 5, 4],
+							"uvNorth": [54, 52, 54, 57],
+							"uvEast": [21, 59, 25, 64],
+							"uvSouth": [58, 52, 58, 57],
+							"uvWest": [21, 59, 25, 64],
+							"uvUp": [54, 52, 54, 48],
+							"uvDown": [54, 48, 54, 52]
+						}
+					]
+				},
+				{
+					"id": "ribbon4",
+					"invertAxis": "xy",
+					"translate": [-8.5, 4, 14],
+					"rotate": [0, -180, 0],
+					"boxes": [
+						{
+							"coordinates": [0, -5, -2, 5, 0, 4],
+							"uvNorth": [42, 52, 47, 52],
+							"uvEast": [38, 52, 42, 52],
+							"uvSouth": [51, 52, 56, 52],
+							"uvWest": [47, 52, 51, 52],
+							"uvUp": [10, 64, 5, 60],
+							"uvDown": [10, 60, 5, 64]
+						},
+						{
+							"coordinates": [0, 0, -2, 5, 0, 4],
+							"uvNorth": [42, 48, 47, 48],
+							"uvEast": [38, 48, 42, 48],
+							"uvSouth": [51, 48, 56, 48],
+							"uvWest": [47, 48, 51, 48],
+							"uvUp": [5, 60, 0, 56],
+							"uvDown": [5, 56, 0, 60]
+						},
+						{
+							"coordinates": [5, -5, -2, 0, 5, 4],
+							"uvNorth": [46, 52, 46, 57],
+							"uvEast": [21, 59, 25, 64],
+							"uvSouth": [50, 52, 50, 57],
+							"uvWest": [21, 59, 25, 64],
+							"uvUp": [46, 52, 46, 48],
+							"uvDown": [46, 48, 46, 52]
+						},
+						{
+							"coordinates": [0, -5, -2, 0, 5, 4],
+							"uvNorth": [54, 52, 54, 57],
+							"uvEast": [21, 59, 25, 64],
+							"uvSouth": [58, 52, 58, 57],
+							"uvWest": [21, 59, 25, 64],
+							"uvUp": [54, 52, 54, 48],
+							"uvDown": [54, 48, 54, 52]
+						}
+					]
+				}
+			],
+			"animations": [
+				{
+					"this.rx": 0
+				}
+			]
+		},
+		{
+			"part": "knob",
+			"id": "knob",
+			"invertAxis": "xy",
+			"translate": [-8, -9, -7],
+			"rotate": [-180, 0, 0],
+			"animations": [
+				{
+					"this.rx": 0
+				}
+			]
+		}
+	]
+}

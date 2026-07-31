@@ -1,0 +1,137 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 64],
+	"models": [
+		{
+			"part": "base",
+			"id": "base",
+			"invertAxis": "xy",
+			"translate": [-8, 0, -8],
+			"rotate": [-180, 0, 0],
+			"boxes": [
+				{"coordinates": [-7, -10, 9, 14, 10, 14], "textureOffset": [0, 19]}
+			],
+			"animations": [
+				{
+					"this.rx": 0
+				}
+			]
+		},
+		{
+			"part": "lid",
+			"id": "lid",
+			"invertAxis": "xy",
+			"translate": [-8, -9, -7],
+			"rotate": [-180, 0, 0],
+			"boxes": [
+				{"coordinates": [-7, 4, 7, 14, 5, 14], "textureOffset": [0, 0]}
+			],
+			"submodels": [
+				{
+					"id": "ribbon2",
+					"invertAxis": "xy",
+					"mirrorTexture": "u",
+					"translate": [-0.5, 4, 14],
+					"boxes": [
+						{
+							"coordinates": [-5, -5, -2, 0, 5, 4],
+							"uvNorth": [46, 52, 46, 57],
+							"uvEast": [8, 59, 4, 64],
+							"uvSouth": [50, 52, 50, 57],
+							"uvWest": [4, 59, 0, 64],
+							"uvUp": [46, 52, 46, 48],
+							"uvDown": [46, 48, 46, 52]
+						},
+						{
+							"coordinates": [-5, -5, -2, 5, 0, 4],
+							"uvNorth": [47, 52, 42, 52],
+							"uvEast": [51, 52, 47, 52],
+							"uvSouth": [56, 52, 51, 52],
+							"uvWest": [42, 52, 38, 52],
+							"uvUp": [0, 59, 5, 55],
+							"uvDown": [5, 55, 10, 59]
+						},
+						{
+							"coordinates": [-5, 0, -2, 5, 0, 4],
+							"uvNorth": [47, 48, 42, 48],
+							"uvEast": [51, 48, 47, 48],
+							"uvSouth": [56, 48, 51, 48],
+							"uvWest": [42, 48, 38, 48],
+							"uvUp": [10, 55, 15, 51],
+							"uvDown": [10, 51, 15, 55]
+						},
+						{
+							"coordinates": [0, -5, -2, 0, 5, 4],
+							"uvNorth": [54, 52, 54, 57],
+							"uvEast": [12, 59, 8, 64],
+							"uvSouth": [58, 52, 58, 57],
+							"uvWest": [16, 59, 12, 64],
+							"uvUp": [54, 52, 54, 48],
+							"uvDown": [54, 48, 54, 52]
+						}
+					]
+				},
+				{
+					"id": "ribbon1",
+					"invertAxis": "xy",
+					"translate": [0.5, 4, 14],
+					"boxes": [
+						{
+							"coordinates": [0, -5, -2, 5, 0, 4],
+							"uvNorth": [42, 52, 47, 52],
+							"uvEast": [38, 52, 42, 52],
+							"uvSouth": [51, 52, 56, 52],
+							"uvWest": [47, 52, 51, 52],
+							"uvUp": [5, 59, 0, 55],
+							"uvDown": [10, 55, 5, 59]
+						},
+						{
+							"coordinates": [0, 0, -2, 5, 0, 4],
+							"uvNorth": [42, 48, 47, 48],
+							"uvEast": [38, 48, 42, 48],
+							"uvSouth": [51, 48, 56, 48],
+							"uvWest": [47, 48, 51, 48],
+							"uvUp": [15, 55, 10, 51],
+							"uvDown": [15, 51, 10, 55]
+						},
+						{
+							"coordinates": [5, -5, -2, 0, 5, 4],
+							"uvNorth": [46, 52, 46, 57],
+							"uvEast": [0, 59, 4, 64],
+							"uvSouth": [50, 52, 50, 57],
+							"uvWest": [4, 59, 8, 64],
+							"uvUp": [46, 52, 46, 48],
+							"uvDown": [46, 48, 46, 52]
+						},
+						{
+							"coordinates": [0, -5, -2, 0, 5, 4],
+							"uvNorth": [54, 52, 54, 57],
+							"uvEast": [8, 59, 12, 64],
+							"uvSouth": [58, 52, 58, 57],
+							"uvWest": [12, 59, 16, 64],
+							"uvUp": [54, 52, 54, 48],
+							"uvDown": [54, 48, 54, 52]
+						}
+					]
+				}
+			],
+			"animations": [
+				{
+					"this.rx": 0
+				}
+			]
+		},
+		{
+			"part": "knob",
+			"id": "knob",
+			"invertAxis": "xy",
+			"translate": [-8, -9, -7],
+			"rotate": [-180, 0, 0],
+			"animations": [
+				{
+					"this.rx": 0
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/cube_all",
+  "textures": {
+    "all": "minecraft:item/flowering_azalea_leaves"
+  }
+}

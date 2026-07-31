@@ -1,0 +1,56 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"bottom": "block/cake_bottom",
+		"top": "block/cake_top",
+		"particle": "block/cake_side",
+		"side": "block/cake_side",
+		"inside": "block/cake_inner"
+	},
+	"elements": [
+		{
+			"from": [9, 0, 9],
+			"to": [15, 8, 15],
+			"faces": {
+				"north": {"uv": [5, 8, 11, 16], "texture": "#side"},
+				"east": {"uv": [5, 8, 11, 16], "texture": "#side"},
+				"south": {"uv": [5, 8, 11, 16], "texture": "#side"},
+				"west": {"uv": [5, 8, 11, 16], "texture": "#side"},
+				"up": {"uv": [7, 1, 13, 7], "texture": "#top"},
+				"down": {"uv": [3, 7, 9, 13], "texture": "#bottom"}
+			}
+		},
+		{
+			"from": [4, 0, 5],
+			"to": [7, 8, 11],
+			"faces": {
+				"north": {"uv": [5, 8, 8, 16], "texture": "#side"},
+				"east": {"uv": [5, 8, 11, 16], "texture": "#side"},
+				"south": {"uv": [8, 8, 11, 16], "texture": "#side"},
+				"west": {"uv": [5, 8, 11, 16], "texture": "#inside"},
+				"up": {"uv": [4, 7, 7, 13], "texture": "#top"},
+				"down": {"uv": [8, 5, 11, 11], "texture": "#bottom"}
+			}
+		},
+		{
+			"from": [9, 0, 1],
+			"to": [15, 8, 7],
+			"faces": {
+				"north": {"uv": [5, 8, 11, 16], "texture": "#side"},
+				"east": {"uv": [5, 8, 11, 16], "texture": "#side"},
+				"south": {"uv": [5, 8, 11, 16], "texture": "#side"},
+				"west": {"uv": [5, 8, 11, 16], "texture": "#side"},
+				"up": {"uv": [1, 1, 7, 7], "texture": "#top"},
+				"down": {"uv": [5, 3, 11, 9], "texture": "#bottom"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "group",
+			"origin": [0, 0, 0],
+			"color": 0,
+			"children": [0, 1, 2]
+		}
+	]
+}
